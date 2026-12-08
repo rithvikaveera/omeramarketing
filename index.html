@@ -9,12 +9,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link 
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" 
-    rel="stylesheet"
-  >
-
-  <script src="https://kit.fontawesome.com/7d8f1f6f0b.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -33,7 +28,7 @@
         <a href="#contact" class="nav-cta">Contact</a>
       </nav>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <span></span>
         <span></span>
         <span></span>
@@ -42,6 +37,9 @@
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
+
     <section class="hero">
       <div class="hero-bg"></div>
 
@@ -50,8 +48,8 @@
           <p class="eyebrow">Digital strategy • branding • growth</p>
 
           <h1>
-            Marketing that makes your brand look
-            <span>expensive, clear, and unforgettable.</span>
+            Good design. Smarter strategy.
+            <span>Meaningful growth.</span>
           </h1>
 
           <p class="hero-text">
@@ -66,13 +64,15 @@
 
           <div class="hero-stats">
             <div>
-              <h3>6+</h3>
-              <p>Client projects</p>
+              <h3>01</h3>
+              <p>Personalized strategy</p>
             </div>
+
             <div>
-              <h3>$7K+</h3>
-              <p>Campaign value</p>
+              <h3>02</h3>
+              <p>Creative execution</p>
             </div>
+
             <div>
               <h3>4</h3>
               <p>Core services</p>
@@ -84,13 +84,13 @@
           <div class="mini-card top-card">
             <p>Brand Growth</p>
             <h3>+148%</h3>
-            <span>Engagement increase</span>
+            <span>Example engagement increase</span>
           </div>
 
           <div class="dashboard-card">
             <div class="dashboard-header">
               <div>
-                <p>Campaign Dashboard</p>
+                <p>Illustrative campaign dashboard</p>
                 <h3>Omera Growth Plan</h3>
               </div>
               <span class="status-dot"></span>
@@ -130,15 +130,19 @@
       </div>
     </section>
 
+    <!-- BRAND STRIP -->
+
     <section class="brand-strip">
       <div class="container strip-content">
-        <p>Trusted for</p>
+        <p>Built for</p>
         <span>Small businesses</span>
         <span>Nonprofits</span>
         <span>Student founders</span>
         <span>Creators</span>
       </div>
     </section>
+
+    <!-- ABOUT SECTION -->
 
     <section class="section about" id="about">
       <div class="container about-grid">
@@ -163,11 +167,14 @@
       </div>
     </section>
 
+    <!-- SERVICES SECTION -->
+
     <section class="section services" id="services">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">What we do</p>
           <h2>Services made for modern brands.</h2>
+
           <p>
             Whether you need a complete brand refresh or just help looking polished online,
             Omera builds marketing systems that feel premium but stay practical.
@@ -175,11 +182,14 @@
         </div>
 
         <div class="services-grid">
+
           <article class="service-card">
             <div class="icon-box">
-              <i class="fa-solid fa-pen-nib"></i>
+              <span aria-hidden="true">✳</span>
             </div>
+
             <h3>Brand Identity</h3>
+
             <p>
               Logos, color palettes, brand voice, and visual direction that make your business
               feel confident and recognizable.
@@ -188,9 +198,11 @@
 
           <article class="service-card featured-card">
             <div class="icon-box">
-              <i class="fa-solid fa-bullhorn"></i>
+              <span aria-hidden="true">↗</span>
             </div>
+
             <h3>Social Media Strategy</h3>
+
             <p>
               Content calendars, post ideas, captions, campaign planning, and growth strategies
               designed to increase engagement.
@@ -199,9 +211,11 @@
 
           <article class="service-card">
             <div class="icon-box">
-              <i class="fa-solid fa-laptop-code"></i>
+              <span aria-hidden="true">▣</span>
             </div>
+
             <h3>Website Design</h3>
+
             <p>
               Clean, responsive, easy-to-navigate websites that help visitors quickly understand
               who you are and what you offer.
@@ -210,57 +224,125 @@
 
           <article class="service-card">
             <div class="icon-box">
-              <i class="fa-solid fa-chart-line"></i>
+              <span aria-hidden="true">▥</span>
             </div>
+
             <h3>Campaign Growth</h3>
+
             <p>
               Outreach campaigns, analytics, digital organization, and growth plans for brands
               ready to expand.
             </p>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- DIGITAL STRATEGY SECTION -->
+
+    <section class="section strategy">
+      <div class="container split">
+
+        <div class="editorial-photo" role="img" aria-label="Creative workspace"></div>
+
+        <div>
+          <p class="eyebrow">Beyond the visuals / 01</p>
+
+          <h2>Make every digital touchpoint count.</h2>
+
+          <p>
+            From the first search to the final inquiry, your brand should tell a
+            consistent story. We connect design, messaging and measurement to help
+            you build a more effective customer journey.
+          </p>
+
+          <div class="detail-line">
+            <strong>01 / Find your audience</strong>
+            <p>Research customers, competitors and opportunities.</p>
+          </div>
+
+          <div class="detail-line">
+            <strong>02 / Build a clear presence</strong>
+            <p>Align your website, content and brand identity.</p>
+          </div>
+
+          <div class="detail-line">
+            <strong>03 / Measure what matters</strong>
+            <p>Define meaningful metrics and identify improvements.</p>
+          </div>
+
+          <a class="btn primary-btn" href="#contact">
+            Discuss your strategy ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+
     <section class="section process">
       <div class="container">
+
         <div class="section-heading">
           <p class="eyebrow">Our process</p>
           <h2>Simple, organized, and actually useful.</h2>
         </div>
 
         <div class="process-grid">
+
           <div class="process-step">
             <span>01</span>
             <h3>Discover</h3>
-            <p>We learn your goals, audience, brand problems, and what you want people to feel.</p>
+            <p>
+              We learn your goals, audience, brand problems,
+              and what you want people to feel.
+            </p>
           </div>
 
           <div class="process-step">
             <span>02</span>
             <h3>Design</h3>
-            <p>We create visuals, messaging, content ideas, and website structure.</p>
+            <p>
+              We create visuals, messaging, content ideas,
+              and website structure.
+            </p>
           </div>
 
           <div class="process-step">
             <span>03</span>
             <h3>Launch</h3>
-            <p>We help you publish confidently with a polished brand system ready to use.</p>
+            <p>
+              We help you publish confidently with a polished
+              brand system ready to use.
+            </p>
           </div>
+
         </div>
       </div>
     </section>
 
+    <!-- PORTFOLIO SECTION -->
+
     <section class="section work" id="work">
       <div class="container">
+
         <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
+          <p class="eyebrow">Selected project concepts</p>
           <h2>Brand systems that look clean and intentional.</h2>
         </div>
 
+        <p class="work-note">
+          Illustrative project directions and stock imagery;
+          ask us about our actual project experience.
+        </p>
+
         <div class="work-grid">
+
           <article class="work-card large-work">
             <div class="work-image gradient-one"></div>
+
             <div class="work-info">
               <p>Nonprofit Campaign</p>
               <h3>Digital donation campaign refresh</h3>
@@ -270,6 +352,7 @@
 
           <article class="work-card">
             <div class="work-image gradient-two"></div>
+
             <div class="work-info">
               <p>Small Business</p>
               <h3>Modern service brand launch</h3>
@@ -279,146 +362,350 @@
 
           <article class="work-card">
             <div class="work-image gradient-three"></div>
+
             <div class="work-info">
               <p>Student Founder</p>
               <h3>Creator portfolio and content plan</h3>
               <span>Website • Strategy</span>
             </div>
           </article>
+
         </div>
       </div>
     </section>
+
+    <!-- BRAND PHILOSOPHY -->
 
     <section class="section testimonials">
       <div class="container testimonial-card">
+
         <div>
-          <p class="eyebrow">Client love</p>
-          <h2>“Omera made our brand look organized, polished, and way more trustworthy.”</h2>
+          <p class="eyebrow">Our philosophy</p>
+
+          <h2>
+            Good marketing should make your business easier
+            to understand, trust, and choose.
+          </h2>
         </div>
 
         <div class="testimonial-person">
-          <div class="avatar">A</div>
+          <div class="avatar">O</div>
+
           <div>
-            <h4>Local Business Client</h4>
-            <p>Brand strategy project</p>
+            <h4>Omera Marketing</h4>
+            <p>Our approach</p>
           </div>
         </div>
+
       </div>
     </section>
 
+    <!-- FREE MARKETING AUDIT -->
+
+    <section class="section audit">
+      <div class="container split">
+
+        <div>
+          <p class="eyebrow">A better starting point</p>
+
+          <h2>Not sure what your brand needs?</h2>
+
+          <p>
+            Request a complimentary introductory marketing review.
+            We can discuss your website, messaging and digital presence,
+            and identify practical next steps.
+          </p>
+
+          <a href="#contact" class="btn secondary-btn" data-service="Marketing Audit">
+            Request a free review ↗
+          </a>
+        </div>
+
+        <div class="audit-list">
+          <span>01 / Website clarity</span>
+          <span>02 / Brand consistency</span>
+          <span>03 / Content opportunities</span>
+          <span>04 / Measurement priorities</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+
     <section class="section pricing" id="pricing">
       <div class="container">
+
         <div class="section-heading">
           <p class="eyebrow">Packages</p>
           <h2>Flexible support for every stage.</h2>
+
           <p>
-            Use these as sample packages. You can change prices depending on your actual clients.
+            Starting prices for focused projects. We tailor every
+            proposal to your goals, timeline, and scope.
           </p>
         </div>
 
         <div class="pricing-grid">
+
+          <!-- STARTER PACKAGE -->
+
           <article class="pricing-card">
             <p class="package-label">Starter</p>
+
             <h3>Brand Basics</h3>
+
             <p class="price">$150+</p>
+
             <ul>
               <li>Mini brand guide</li>
               <li>Color palette</li>
               <li>Logo refresh ideas</li>
               <li>Social media profile cleanup</li>
             </ul>
-            <a href="#contact" class="btn card-btn">Choose Starter</a>
+
+            <a href="#contact" class="btn card-btn" data-service="Starter Package">
+              Choose Starter
+            </a>
           </article>
+
+          <!-- GROWTH PACKAGE -->
 
           <article class="pricing-card popular">
             <div class="popular-badge">Most Popular</div>
+
             <p class="package-label">Growth</p>
+
             <h3>Social + Strategy</h3>
+
             <p class="price">$350+</p>
+
             <ul>
               <li>Content calendar</li>
               <li>Campaign strategy</li>
               <li>Caption templates</li>
               <li>Analytics recommendations</li>
             </ul>
-            <a href="#contact" class="btn primary-btn">Choose Growth</a>
+
+            <a href="#contact" class="btn primary-btn" data-service="Growth Package">
+              Choose Growth
+            </a>
           </article>
+
+          <!-- PREMIUM PACKAGE -->
 
           <article class="pricing-card">
             <p class="package-label">Premium</p>
+
             <h3>Full Digital Kit</h3>
+
             <p class="price">$750+</p>
+
             <ul>
               <li>Website design</li>
               <li>Brand identity system</li>
               <li>Social launch plan</li>
               <li>Digital organization setup</li>
             </ul>
-            <a href="#contact" class="btn card-btn">Choose Premium</a>
+
+            <a href="#contact" class="btn card-btn" data-service="Premium Package">
+              Choose Premium
+            </a>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- FAQ SECTION -->
+
+    <section class="section faq" id="faq">
+      <div class="container split">
+
+        <div>
+          <p class="eyebrow">Frequently asked questions</p>
+
+          <h2>Good questions. Clear answers.</h2>
+
+          <p>
+            Still curious? Get in touch and we can talk
+            through your project.
+          </p>
+        </div>
+
+        <div class="faq-list">
+
+          <details>
+            <summary>Who do you work with?</summary>
+            <p>
+              Small businesses, nonprofits, creators and student
+              founders looking for a stronger digital presence.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I request just one service?</summary>
+            <p>
+              Yes. We can discuss a standalone project or a
+              package based on your needs.
+            </p>
+          </details>
+
+          <details>
+            <summary>How long does a project take?</summary>
+            <p>
+              Timing depends on the scope, content readiness and
+              feedback. We agree on a timeline before work begins.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you offer ongoing support?</summary>
+            <p>
+              Ask us about ongoing content planning, reporting
+              and website updates. Availability and pricing are
+              agreed individually.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do I get started?</summary>
+            <p>
+              Tell us about your goals using the inquiry form
+              below. We can then discuss scope and pricing.
+            </p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+
     <section class="section contact" id="contact">
       <div class="container contact-grid">
+
         <div class="contact-content">
-          <p class="eyebrow">Let’s build</p>
-          <h2>Ready to make your brand look rich, clean, and professional?</h2>
+          <p class="eyebrow">Let's build</p>
+
+          <h2>
+            Ready to make your brand look rich, clean, and professional?
+          </h2>
+
           <p>
-            Tell us what you need help with, and we’ll help you turn it into a polished digital presence.
+            Tell us what you need help with, and we'll help
+            you turn it into a polished digital presence.
           </p>
 
           <div class="contact-details">
-            <p><i class="fa-solid fa-envelope"></i> hello@omeramarketing.com</p>
-            <p><i class="fa-brands fa-instagram"></i> @omeramarketing</p>
-            <p><i class="fa-solid fa-location-dot"></i> Based in Florida</p>
+
+            <p>
+              <span aria-hidden="true">✉</span>
+              hello@omeramarketing.com
+            </p>
+
+            <p>
+              <span aria-hidden="true">◎</span>
+              @omeramarketing
+            </p>
+
+            <p>
+              <span aria-hidden="true">⌖</span>
+              Based in Florida
+            </p>
+
           </div>
         </div>
 
         <form class="contact-form" id="contactForm">
+
           <label>
             Name
-            <input type="text" placeholder="Your name" required>
+            <input
+              name="name"
+              type="text"
+              placeholder="Your name"
+              required
+            >
           </label>
 
           <label>
             Email
-            <input type="email" placeholder="you@example.com" required>
+            <input
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              required
+            >
           </label>
 
           <label>
             What do you need?
-            <select required>
+
+            <select name="service" required>
               <option value="">Choose a service</option>
               <option>Brand Identity</option>
               <option>Social Media Strategy</option>
               <option>Website Design</option>
               <option>Campaign Growth</option>
+              <option>Marketing Audit</option>
+              <option>Starter Package</option>
+              <option>Growth Package</option>
+              <option>Premium Package</option>
             </select>
           </label>
 
           <label>
             Message
-            <textarea placeholder="Tell us about your project..." required></textarea>
+
+            <textarea
+              name="message"
+              placeholder="Tell us about your project..."
+              required
+            ></textarea>
           </label>
 
-          <button type="submit" class="btn primary-btn">Send Message</button>
+          <label>
+            Estimated budget
 
-          <p class="form-message" id="formMessage"></p>
+            <select name="budget">
+              <option>Not sure yet</option>
+              <option>Under $250</option>
+              <option>$250–$750</option>
+              <option>$750+</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn primary-btn">
+            Open email draft ↗
+          </button>
+
+          <small>
+            This opens your email app. Send the draft
+            there to submit your inquiry.
+          </small>
+
+          <p class="form-message" id="formMessage" role="status"></p>
+
         </form>
       </div>
     </section>
+
   </main>
+
+  <!-- FOOTER -->
 
   <footer class="footer">
     <div class="container footer-content">
+
       <a href="#" class="logo">
         <span class="logo-mark">O</span>
         <span>Omera Marketing</span>
       </a>
 
-      <p>Premium digital marketing for brands with something to say.</p>
+      <p>
+        Premium digital marketing for brands with something to say.
+      </p>
 
       <div class="footer-links">
         <a href="#about">About</a>
@@ -426,15 +713,21 @@
         <a href="#work">Work</a>
         <a href="#contact">Contact</a>
       </div>
+
     </div>
 
-    <p class="copyright">© 2026 Omera Marketing. All rights reserved.</p>
+    <p class="copyright">
+      © 2026 Omera Marketing. All rights reserved.
+    </p>
   </footer>
 
-  <button class="scroll-top" id="scrollTop">
-    <i class="fa-solid fa-arrow-up"></i>
+  <!-- SCROLL TO TOP BUTTON -->
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">
+    ↑
   </button>
 
   <script src="script.js"></script>
+
 </body>
 </html>
