@@ -1,4 +1,3 @@
-script.jss
 const navbar = document.querySelector(".navbar");
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
